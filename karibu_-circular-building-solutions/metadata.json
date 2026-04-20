@@ -1,8 +1,0 @@
-{
-  "name": "KARIBU: Circular Building Solutions",
-  "description": "A high-end platform for building developers to inventory on-site materials and receive AI-driven architectural reuse strategies to minimize waste and maximize circularity.",
-  "requestFramePermissions": [
-    "camera"
-  ],
-  "majorCapabilities": []
-}
